@@ -13,7 +13,7 @@
 					<inline><span class="oi oi-envelope-closed"></span>
 					fe.elimelek@avanhandava.org</inline><br>
 					<inline><span class="oi oi-phone"></span>
-					11986352202</inline>
+					(removido)</inline>
 					<br><br>
 					<div class="row">
 						<div class="borda">
