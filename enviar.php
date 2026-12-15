@@ -29,7 +29,7 @@ try{
 	//modo smpt auth - cliente habilitado:
 	$mail->SMPTAuth='true';
 	$mail->Username='fefeelimelek@gmail.com';
-	$mail->Password='6hjw454d';
+	$mail->Password=getenv('SMTP_PASSWORD');
 	$mail->Port = 587;
 
 	$mail->setFrom('$email');
