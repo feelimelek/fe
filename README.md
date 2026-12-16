@@ -10,4 +10,4 @@ Site pessoal que desenvolvi em 2021, durante a graduação em Sistemas de Inform
 
 A pasta `app/` (CSS, imagens e configuração do banco) não foi enviada para o repositório, então o código está aqui como registro de aprendizado e não roda sozinho.
 
-Meu portfólio atual: https://feelimelek.github.io/site-fernanda-elimelek/
+Meu portfólio atual: https://feelimelek.github.io/site/
